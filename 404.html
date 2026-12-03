@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>404 // Ley Line Desync — Genshin DPS Archive</title>
+
+  <!--
+    GITHUB PAGES DEEP-LINK FIX:
+    Uncomment the line below when pushing to GitHub Pages so broken nested URLs
+    (e.g. /Genshin-Tier-List/characters/unknown.html) still resolve CSS, JS, and 3D models.
+    Keep it commented while testing locally from your file system.
+  -->
+  <!-- <base href="/Genshin-Tier-List/"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/404.css">
+
+  <!-- Three.js Official ES Module Import Map -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.164.1/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.164.1/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Custom Cursor Layer (Preserved Identically from Homepage) -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Spatial Ambient Illumination & Optional Texture Backdrop -->
+  <div class="spatial-mesh-canvas" aria-hidden="true">
+    <div class="bg-texture-layer"></div>
+    <div class="ambient-glow glow-geo-primary"></div>
+    <div class="ambient-glow glow-abyss-cyan"></div>
+    <div class="ambient-glow glow-amber-core"></div>
+  </div>
+
+  <!-- Massive Parallax Backdrop Typography -->
+  <div class="backdrop-404-wrap" aria-hidden="true" id="backdrop404">
+    <span class="backdrop-404-text">404</span>
+  </div>
+
+  <div class="site-container">
+
+    <!-- Floating Spatial System Telemetry Bar -->
+    <header class="system-bar">
+      <div class="sys-left">
+        <span class="status-pulse status-desync"></span>
+        <div class="breadcrumb-nav">
+          <a href="index.html">ARCHIVE // V7.0</a>
+          <span class="mono-meta dim">/</span>
+          <span class="mono-meta alert-text">ERR_404 // LEY_LINE_DESYNC</span>
+        </div>
+      </div>
+      <div class="sys-right">
+        <span class="mono-meta dim" id="coordReadout">SECTOR: UNMAPPED</span>
+        <span class="mono-meta path-chip" id="brokenPathPill">/unknown</span>
+      </div>
+    </header>
+
+    <!-- Primary Spatial Split Grid -->
+    <main class="error-spatial-grid">
+
+      <!-- LEFT COLUMN: Editorial Telemetry, Paimon HUD & Warp Actions -->
+      <section class="error-editorial-col">
+        <div class="hero-label-wrap">
+          <span class="section-tag geo-gold">[ 404 // BOUNDARY VIOLATION ]</span>
+          <span class="tag-pill">OUT OF BOUNDS</span>
+        </div>
+
+        <h1 class="hero-main-title">
+          <span class="title-bold">REALM</span>
+          <span class="title-outline">UNFOUND</span>
+        </h1>
+
+        <p class="hero-lead">
+          The Irminsul record you requested has been severed or relocated beyond the current Version 7.0 archive boundaries. Re-align with an active Teleport Waypoint below.
+        </p>
+
+        <!-- Paimon Boundary Warning Strip (Floating Axiom HUD Style) -->
+        <div class="paimon-hud-strip" id="paimonHud">
+          <div class="paimon-avatar-frame">
+            <img
+              src="assets/images/404/paimon-alert.webp"
+              alt="Paimon Boundary Alert"
+              id="paimonImg"
+            >
+          </div>
+          <div class="paimon-hud-copy">
+            <div class="paimon-hud-meta">
+              <span class="mono-meta geo-text">EMERGENCY GUIDE INTERCEPT</span>
+              <span class="mono-meta dim">• CODE 404</span>
+            </div>
+            <p class="paimon-quote">
+              "How about we explore the area ahead of us later?"
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary Warp CTA Buttons -->
+        <div class="warp-action-row">
+          <a href="index.html" class="warp-btn warp-btn-primary">
+            <span class="btn-tag">WAYPOINT</span>
+            <span class="btn-label">Return to Archive Home</span>
+            <span class="btn-arrow">→</span>
+          </a>
+          <button type="button" class="warp-btn warp-btn-secondary" id="goBackBtn">
+            <span class="btn-arrow">←</span>
+            <span class="btn-label">Previous Coordinate</span>
+          </button>
+        </div>
+
+        <!-- Quick-Warp Bento Dock (Glassmorphism + Cursor Spotlight) -->
+        <div class="warp-bento-section">
+          <div class="dock-header">
+            <span class="mono-meta dim">[ ACTIVE TELEPORT WAYPOINTS ]</span>
+            <span class="mono-meta dim">VER 7.0 ROSTER</span>
+          </div>
+
+          <div class="warp-bento-grid">
+            <a href="tiers/ss-tier.html" class="warp-tile tile-ss">
+              <div class="tile-top">
+                <span class="tile-code">01 // APEX</span>
+                <span class="tile-tier">SS</span>
+              </div>
+              <div class="tile-title">SS-Tier Roster</div>
+              <div class="tile-sub">Mavuika • Sandrone • Zibai</div>
+            </a>
+
+            <a href="tiers/s-tier.html" class="warp-tile tile-s">
+              <div class="tile-top">
+                <span class="tile-code">02 // META</span>
+                <span class="tile-tier">S</span>
+              </div>
+              <div class="tile-title">S-Tier Roster</div>
+              <div class="tile-sub">Varka • Skirk • Mizuki</div>
+            </a>
+
+            <a href="tiers/a-tier.html" class="warp-tile tile-a">
+              <div class="tile-top">
+                <span class="tile-code">03 // CORE</span>
+                <span class="tile-tier">A</span>
+              </div>
+              <div class="tile-title">A-Tier Roster</div>
+              <div class="tile-sub">Arlecchino • Neuvillette</div>
+            </a>
+
+            <a href="tiers/b-tier.html" class="warp-tile tile-b">
+              <div class="tile-top">
+                <span class="tile-code">04 // ALT</span>
+                <span class="tile-tier">B / C</span>
+              </div>
+              <div class="tile-title">Legacy Tiers</div>
+              <div class="tile-sub">Ayaka • Clorinde • Navia</div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Interactive 3D Geo Spatial Stage -->
+      <section class="error-stage-col">
+        <div class="geo-stage-card" id="geoStageCard">
+          <!-- Stage Corner Telemetry -->
+          <div class="stage-hud-top">
+            <span class="mono-meta geo-text">[ GEO CONSTRUCT // 3D VIEWPORT ]</span>
+            <span class="mono-meta dim" id="modelStatusTag">INITIALIZING...</span>
+          </div>
+
+          <!-- Rotating Transparent Geo Sigil Layer (User Asset) -->
+          <div class="geo-sigil-backdrop" aria-hidden="true">
+            <img
+              src="assets/images/404/geo-sigil.webp"
+              alt=""
+              class="geo-sigil-img"
+              id="geoSigilImg"
+            >
+          </div>
+
+          <!-- Geo Resonance Shockwave Ring (Triggered on Pulse Click) -->
+          <div class="resonance-wave" id="resonanceWave" aria-hidden="true"></div>
+
+          <!-- Three.js WebGL Mount -->
+          <div class="three-canvas-mount" id="threeMount"></div>
+
+          <!-- Clean Loading / Asset Diagnostic Overlay (No Dummy Geometry) -->
+          <div class="stage-overlay" id="stageOverlay">
+            <div class="overlay-inner">
+              <span class="mono-meta geo-text" id="overlayTitle">SYNCHRONIZING LEY LINE...</span>
+              <p class="overlay-desc" id="overlayDesc">Loading 3D asset from <code>assets/models/geo-404.glb</code></p>
+              <div class="load-bar-track" id="loadBarTrack">
+                <div class="load-bar-fill" id="loadBarFill"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Spatial Control Dock -->
+          <div class="stage-controls-bar">
+            <div class="stage-hint mono-meta dim">DRAG TO ORBIT • SCROLL TO ZOOM</div>
+            <div class="stage-btn-group">
+              <button type="button" class="stage-pill-btn active" id="btnAutoRotate">ORBIT: ON</button>
+              <button type="button" class="stage-pill-btn" id="btnResonance">GEO RESONANCE</button>
+              <button type="button" class="stage-pill-btn" id="btnResetCam">RESET</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Technical Footer -->
+    <footer class="site-footer">
+      <div class="footer-meta">
+        <span>GENSHIN DPS ARCHIVE // ERROR 404 TELEMETRY</span>
+        <span class="dim">INDEPENDENT COMPUTATIONAL THEORYCRAFTING</span>
+      </div>
+      <p class="footer-disclaimer">
+        Not affiliated with or endorsed by HoYoverse. Genshin Impact is a registered trademark of HoYoverse.
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- GSAP 3.12.5 (Matches Homepage Cursor & Motion Engine) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script type="module" src="js/404.js"></script>
+</body>
+</html>
