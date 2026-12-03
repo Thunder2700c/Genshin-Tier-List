@@ -4,7 +4,7 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const MODEL_PATH = 'assets/models/geo-404.glb';
+const MODEL_PATH = '/assets/models/geo-404.glb';
 const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ==========================================================================
@@ -33,18 +33,18 @@ function initTelemetry() {
     coordReadout.textContent = `SECTOR: LIYUE-${String(Math.abs(hash)).padStart(4, '0')}`;
   }
 
-  // Back button fallback to homepage if no history
+  // Back button fallback to root homepage if no history
   if (goBackBtn) {
     goBackBtn.addEventListener('click', () => {
       if (window.history.length > 1) {
         window.history.back();
       } else {
-        window.location.href = 'index.html';
+        window.location.href = '/';
       }
     });
   }
 
-  // Cleanly hide optional 2D image layers if the user hasn't dropped them in yet
+  // Cleanly hide optional 2D image layers if assets aren't uploaded yet
   if (paimonImg) {
     paimonImg.addEventListener('error', () => {
       paimonImg.style.display = 'none';
@@ -241,7 +241,7 @@ function initGeo3DStage() {
 
       modelPivot.add(loadedModel);
 
-      // Play embedded animation clip if the .glb includes one (e.g. idle/Geo pose animation)
+      // Play embedded animation clip if the .glb includes one
       if (gltf.animations && gltf.animations.length > 0) {
         mixer = new THREE.AnimationMixer(loadedModel);
         const action = mixer.clipAction(gltf.animations[0]);
@@ -270,7 +270,7 @@ function initGeo3DStage() {
       }
     },
     () => {
-      // Clean diagnostic prompt when user hasn't placed geo-404.glb yet (never creates dummy 3D shapes)
+      // Clean diagnostic prompt when user hasn't placed geo-404.glb yet
       if (statusTag) statusTag.textContent = 'AWAITING ASSET';
       if (overlayTitle) overlayTitle.textContent = '3D MODEL ASSET PENDING';
       if (overlayDesc) {
@@ -329,7 +329,7 @@ function initGeo3DStage() {
         resonanceWave.classList.add('is-pulsing');
       }
 
-      // Micro FOV punch & model lift
+      // Smooth 90-degree model spin burst
       if (typeof window.gsap !== 'undefined' && !REDUCED_MOTION) {
         gsap.fromTo(
           modelPivot.rotation,
