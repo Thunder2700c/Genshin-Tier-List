@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>404 // Ley Line Desync — Genshin DPS Archive</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>404 — Page Not Found | Genshin Tier List</title>
 
   <base href="/">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/404.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/404.css?v=5">
 
   <script type="importmap">
     {
@@ -23,186 +23,183 @@
 </head>
 <body>
 
+  <!-- Custom Cursor (Desktop & PC Only) -->
   <div class="cursor"></div>
   <div class="cursor-follower"></div>
 
-  <div class="spatial-mesh-canvas" aria-hidden="true">
-    <div class="bg-texture-layer"></div>
-    <div class="ambient-glow glow-geo-primary"></div>
-    <div class="ambient-glow glow-abyss-cyan"></div>
-    <div class="ambient-glow glow-amber-core"></div>
+  <!-- Subtle Film Grain & Atmospheric Light -->
+  <div class="grain-layer" aria-hidden="true"></div>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-photo"></div>
+    <div class="ambient-orb orb-gold"></div>
+    <div class="ambient-orb orb-deep"></div>
   </div>
 
-  <div class="backdrop-404-wrap" aria-hidden="true" id="backdrop404">
-    <span class="backdrop-404-text">404</span>
-  </div>
+  <!-- Root Adaptive Shell (Transforms across Mobile / Desktop / PC) -->
+  <div class="page-shell">
 
-  <div class="site-container">
-
-    <header class="system-bar">
-      <div class="sys-left">
-        <span class="status-pulse status-desync"></span>
-        <div class="breadcrumb-nav">
-          <a href="/">ARCHIVE // V7.0</a>
-          <span class="mono-meta dim">/</span>
-          <span class="mono-meta alert-text">ERR_404 // LEY_LINE_DESYNC</span>
-        </div>
-      </div>
-      <div class="sys-right">
-        <span class="mono-meta dim" id="coordReadout">SECTOR: UNMAPPED</span>
-        <span class="mono-meta path-chip" id="brokenPathPill">/unknown</span>
-      </div>
+    <!-- Minimal Top Header -->
+    <header class="top-header">
+      <a href="/" class="brand-link">Genshin Tier List</a>
+      <nav class="top-quick-links" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/tiers/ss-tier.html">SS Tier</a>
+        <a href="/tiers/s-tier.html">S Tier</a>
+      </nav>
+      <span class="error-code-label">Error 404</span>
     </header>
 
-    <main class="error-spatial-grid">
+    <!-- Interactive 3D Geo Stage (Full-Bleed on PC, Left Poster Frame on Desktop, Top Open Stage on Mobile) -->
+    <section class="geo-stage" id="geoStage" aria-label="Interactive 3D Geo showcase">
+      <!-- Viewfinder corner ticks (visible in Desktop editorial poster mode) -->
+      <span class="vf-corner tl" aria-hidden="true"></span>
+      <span class="vf-corner tr" aria-hidden="true"></span>
+      <span class="vf-corner bl" aria-hidden="true"></span>
+      <span class="vf-corner br" aria-hidden="true"></span>
 
-      <section class="error-editorial-col">
-        <div class="hero-label-wrap">
-          <span class="section-tag geo-gold">[ 404 // BOUNDARY VIOLATION ]</span>
-          <span class="tag-pill">OUT OF BOUNDS</span>
+      <!-- Sculptural 404 Watermark -->
+      <div class="stage-watermark" id="stageWatermark" aria-hidden="true">404</div>
+
+      <!-- Rotating User Geo Sigil -->
+      <div class="geo-sigil-wrap" aria-hidden="true">
+        <img src="/assets/images/404/geo-sigil.webp" alt="" class="geo-sigil" id="geoSigil">
+      </div>
+
+      <!-- Geo Pulse Shockwave -->
+      <div class="geo-pulse-ring" id="geoPulseRing" aria-hidden="true"></div>
+
+      <!-- Three.js WebGL Mount -->
+      <div class="three-mount" id="threeMount"></div>
+
+      <!-- Silent Minimal Progress Hairline (auto-hides on load or if no .glb yet) -->
+      <div class="silent-loader" id="silentLoader" aria-hidden="true">
+        <div class="silent-loader-bar" id="silentLoaderBar"></div>
+      </div>
+
+      <!-- Stage Controls (Floating Bottom Dock on PC, Hairline Bar on Desktop, Compact Pills on Mobile) -->
+      <div class="stage-dock">
+        <span class="dock-hint">Drag to rotate</span>
+        <div class="dock-actions">
+          <button type="button" class="dock-btn is-active" id="btnSpin">Spin</button>
+          <button type="button" class="dock-btn" id="btnPulse">Geo Pulse</button>
+          <button type="button" class="dock-btn" id="btnReset">Reset</button>
         </div>
+      </div>
+    </section>
 
-        <h1 class="hero-main-title">
-          <span class="title-bold">REALM</span>
-          <span class="title-outline">UNFOUND</span>
+    <!-- Editorial Message & Primary Actions (Bottom Sheet on Mobile, Right Column on Desktop, Left Wing on PC) -->
+    <section class="editorial-panel">
+      <div class="sheet-handle" aria-hidden="true"></div>
+
+      <div class="editorial-inner">
+        <p class="eyebrow">404 — Off the Map</p>
+
+        <h1 class="display-heading">
+          This page wandered <span class="serif-accent">out of bounds.</span>
         </h1>
 
-        <p class="hero-lead">
-          The Irminsul record you requested has been severed or relocated beyond the current Version 7.0 archive boundaries. Re-align with an active Teleport Waypoint below.
+        <p class="lead-copy">
+          The guide or character page you tried to open isn't here anymore—it may have been moved or hasn't been added yet.
         </p>
 
-        <div class="paimon-hud-strip" id="paimonHud">
-          <div class="paimon-avatar-frame">
-            <img
-              src="/assets/images/404/paimon-alert.webp"
-              alt="Paimon Boundary Alert"
-              id="paimonImg"
-            >
+        <!-- Clean Human Paimon Quote -->
+        <blockquote class="paimon-quote-block">
+          <div class="paimon-thumb" id="paimonThumb">
+            <img src="/assets/images/404/paimon-alert.webp" alt="Paimon" id="paimonImg">
           </div>
-          <div class="paimon-hud-copy">
-            <div class="paimon-hud-meta">
-              <span class="mono-meta geo-text">EMERGENCY GUIDE INTERCEPT</span>
-              <span class="mono-meta dim">• CODE 404</span>
-            </div>
-            <p class="paimon-quote">
-              "How about we explore the area ahead of us later?"
-            </p>
+          <div class="paimon-text-wrap">
+            <p class="paimon-line">“How about we explore the area ahead of us later?”</p>
+            <cite class="paimon-cite">— Paimon</cite>
           </div>
-        </div>
+        </blockquote>
 
-        <div class="warp-action-row">
-          <a href="/" class="warp-btn warp-btn-primary">
-            <span class="btn-tag">WAYPOINT</span>
-            <span class="btn-label">Return to Archive Home</span>
-            <span class="btn-arrow">→</span>
+        <!-- Magnetic Action Buttons -->
+        <div class="action-group">
+          <a href="/" class="btn-primary magnetic">
+            <span class="btn-bg"></span>
+            <span class="btn-content">Back to Home</span>
           </a>
-          <button type="button" class="warp-btn warp-btn-secondary" id="goBackBtn">
-            <span class="btn-arrow">←</span>
-            <span class="btn-label">Previous Coordinate</span>
+          <button type="button" class="btn-secondary magnetic" id="btnGoBack">
+            <span class="btn-content">Go Back</span>
           </button>
         </div>
-
-        <div class="warp-bento-section">
-          <div class="dock-header">
-            <span class="mono-meta dim">[ ACTIVE TELEPORT WAYPOINTS ]</span>
-            <span class="mono-meta dim">VER 7.0 ROSTER</span>
-          </div>
-
-          <div class="warp-bento-grid">
-            <a href="/tiers/ss-tier.html" class="warp-tile tile-ss">
-              <div class="tile-top">
-                <span class="tile-code">01 // APEX</span>
-                <span class="tile-tier">SS</span>
-              </div>
-              <div class="tile-title">SS-Tier Roster</div>
-              <div class="tile-sub">Mavuika • Sandrone • Zibai</div>
-            </a>
-
-            <a href="/tiers/s-tier.html" class="warp-tile tile-s">
-              <div class="tile-top">
-                <span class="tile-code">02 // META</span>
-                <span class="tile-tier">S</span>
-              </div>
-              <div class="tile-title">S-Tier Roster</div>
-              <div class="tile-sub">Varka • Skirk • Mizuki</div>
-            </a>
-
-            <a href="/tiers/a-tier.html" class="warp-tile tile-a">
-              <div class="tile-top">
-                <span class="tile-code">03 // CORE</span>
-                <span class="tile-tier">A</span>
-              </div>
-              <div class="tile-title">A-Tier Roster</div>
-              <div class="tile-sub">Arlecchino • Neuvillette</div>
-            </a>
-
-            <a href="/tiers/b-tier.html" class="warp-tile tile-b">
-              <div class="tile-top">
-                <span class="tile-code">04 // ALT</span>
-                <span class="tile-tier">B / C</span>
-              </div>
-              <div class="tile-title">Legacy Tiers</div>
-              <div class="tile-sub">Ayaka • Clorinde • Navia</div>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="error-stage-col">
-        <div class="geo-stage-card" id="geoStageCard">
-          <div class="stage-hud-top">
-            <span class="mono-meta geo-text">[ GEO CONSTRUCT // 3D VIEWPORT ]</span>
-            <span class="mono-meta dim" id="modelStatusTag">INITIALIZING...</span>
-          </div>
-
-          <div class="geo-sigil-backdrop" aria-hidden="true">
-            <img
-              src="/assets/images/404/geo-sigil.webp"
-              alt=""
-              class="geo-sigil-img"
-              id="geoSigilImg"
-            >
-          </div>
-
-          <div class="resonance-wave" id="resonanceWave" aria-hidden="true"></div>
-          <div class="three-canvas-mount" id="threeMount"></div>
-
-          <div class="stage-overlay" id="stageOverlay">
-            <div class="overlay-inner">
-              <span class="mono-meta geo-text" id="overlayTitle">SYNCHRONIZING LEY LINE...</span>
-              <p class="overlay-desc" id="overlayDesc">Loading 3D asset from <code>/assets/models/geo-404.glb</code></p>
-              <div class="load-bar-track" id="loadBarTrack">
-                <div class="load-bar-fill" id="loadBarFill"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="stage-controls-bar">
-            <div class="stage-hint mono-meta dim">DRAG TO ORBIT • SCROLL TO ZOOM</div>
-            <div class="stage-btn-group">
-              <button type="button" class="stage-pill-btn active" id="btnAutoRotate">ORBIT: ON</button>
-              <button type="button" class="stage-pill-btn" id="btnResonance">GEO RESONANCE</button>
-              <button type="button" class="stage-pill-btn" id="btnResetCam">RESET</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-meta">
-        <span>GENSHIN DPS ARCHIVE // ERROR 404 TELEMETRY</span>
-        <span class="dim">INDEPENDENT COMPUTATIONAL THEORYCRAFTING</span>
       </div>
-      <p class="footer-disclaimer">
-        Not affiliated with or endorsed by HoYoverse. Genshin Impact is a registered trademark of HoYoverse.
-      </p>
+    </section>
+
+    <!-- Tier Directory (Swipeable Strip on Mobile, Hairline List on Desktop, Right Wing Interactive Index on PC) -->
+    <aside class="tier-panel" aria-label="Browse character tiers">
+      <div class="tier-panel-header">
+        <span class="tier-panel-title">Jump to a Tier</span>
+        <span class="tier-panel-sub">Character Rankings</span>
+      </div>
+
+      <nav class="tier-list">
+        <a href="/tiers/ss-tier.html" class="tier-row" data-accent="#e8b454">
+          <span class="tier-rank rank-ss">SS</span>
+          <span class="tier-info">
+            <span class="tier-name">Apex Carries</span>
+            <span class="tier-chars">Mavuika · Sandrone · Zibai</span>
+          </span>
+          <span class="tier-arrow">↗</span>
+        </a>
+
+        <a href="/tiers/s-tier.html" class="tier-row" data-accent="#e85d5d">
+          <span class="tier-rank rank-s">S</span>
+          <span class="tier-info">
+            <span class="tier-name">Top Meta</span>
+            <span class="tier-chars">Varka · Skirk · Mizuki</span>
+          </span>
+          <span class="tier-arrow">↗</span>
+        </a>
+
+        <a href="/tiers/a-plus-tier.html" class="tier-row" data-accent="#f08c42">
+          <span class="tier-rank rank-aplus">A+</span>
+          <span class="tier-info">
+            <span class="tier-name">High Contenders</span>
+            <span class="tier-chars">Strong Specialized Carries</span>
+          </span>
+          <span class="tier-arrow">↗</span>
+        </a>
+
+        <a href="/tiers/a-tier.html" class="tier-row" data-accent="#b072f0">
+          <span class="tier-rank rank-a">A</span>
+          <span class="tier-info">
+            <span class="tier-name">Core Roster</span>
+            <span class="tier-chars">Arlecchino · Neuvillette</span>
+          </span>
+          <span class="tier-arrow">↗</span>
+        </a>
+
+        <a href="/tiers/b-tier.html" class="tier-row" data-accent="#5698f5">
+          <span class="tier-rank rank-b">B</span>
+          <span class="tier-info">
+            <span class="tier-name">Solid Alternatives</span>
+            <span class="tier-chars">Clorinde · Navia · Ayaka</span>
+          </span>
+          <span class="tier-arrow">↗</span>
+        </a>
+
+        <a href="/tiers/c-tier.html" class="tier-row" data-accent="#3ec48f">
+          <span class="tier-rank rank-c">C</span>
+          <span class="tier-info">
+            <span class="tier-name">Classic Picks</span>
+            <span class="tier-chars">Niche &amp; Legacy Builds</span>
+          </span>
+          <span class="tier-arrow">↗</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Minimal Footer (Desktop & PC) -->
+    <footer class="bottom-footer">
+      <span>Genshin Tier List</span>
+      <span class="footer-note">Press Space for Geo Pulse · R to Reset</span>
+      <span class="footer-legal">Not affiliated with HoYoverse</span>
     </footer>
 
   </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script type="module" src="/js/404.js?v=4"></script>
+  <script type="module" src="/js/404.js?v=5"></script>
 </body>
 </html>
